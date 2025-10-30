@@ -1,0 +1,77 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\1.jpg",
+      "PackagePath": "staticwebassets\\images\\1.jpg"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\2.jpg",
+      "PackagePath": "staticwebassets\\images\\2.jpg"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\3.jpg",
+      "PackagePath": "staticwebassets\\images\\3.jpg"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\4.jpg",
+      "PackagePath": "staticwebassets\\images\\4.jpg"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\5.jpg",
+      "PackagePath": "staticwebassets\\images\\5.jpg"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\6.jpg",
+      "PackagePath": "staticwebassets\\images\\6.jpg"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\7.jpg",
+      "PackagePath": "staticwebassets\\images\\7.jpg"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\8.jpg",
+      "PackagePath": "staticwebassets\\images\\8.jpg"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\bear.png",
+      "PackagePath": "staticwebassets\\images\\bear.png"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\bosskfc.png",
+      "PackagePath": "staticwebassets\\images\\bosskfc.png"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\cat.png",
+      "PackagePath": "staticwebassets\\images\\cat.png"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\chemical_scientist.png",
+      "PackagePath": "staticwebassets\\images\\chemical_scientist.png"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\firefighters.png",
+      "PackagePath": "staticwebassets\\images\\firefighters.png"
+    },
+    {
+      "Id": "C:\\Desktop\\Prog\\СИстемный прогер\\BiosafeDatabaseProvider\\wwwroot\\images\\meeting.png",
+      "PackagePath": "staticwebassets\\images\\meeting.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BiosafeDatabaseProvider.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BiosafeDatabaseProvider.props",
+      "PackagePath": "build\\BiosafeDatabaseProvider.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BiosafeDatabaseProvider.props",
+      "PackagePath": "buildMultiTargeting\\BiosafeDatabaseProvider.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BiosafeDatabaseProvider.props",
+      "PackagePath": "buildTransitive\\BiosafeDatabaseProvider.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

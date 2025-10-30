@@ -1,0 +1,6 @@
+@BiosafeDatabaseProvider_HostAddress = http://localhost:5187
+
+GET {{BiosafeDatabaseProvider_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
