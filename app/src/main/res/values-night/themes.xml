@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.BioSafe" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorPrimaryVariant">@color/accent_blue</item>
+        <item name="colorOnPrimary">@color/primary_black</item>
+        <item name="colorSecondary">@color/background_white</item>
+        <item name="colorSecondaryVariant">@color/background_white</item>
+        <item name="colorOnSecondary">@color/background_white</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+
+    <style name="TextAppearance.AppCompat.Body1" parent="">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/border_grey</item>
+    </style>
+
+<!--    <style name="Element.Background">-->
+<!--        <item name="android:background">@color/night_element_background</item>-->
+<!--    </style>-->
+</resources>

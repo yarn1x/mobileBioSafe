@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">BioSafe</string>
+    <string name="title_home">Главная</string>
+    <string name="home_messages">Экстренная информация</string>
+    <string name="home_news">Новости</string>
+    <string name="title_articles">Памятки</string>
+    <string name="title_messages">Сообщения</string>
+    <string name="title_map">Карта</string>
+    <string name="title_sos"> </string>
+    <string name="hint_search">Поиск</string>
+</resources>

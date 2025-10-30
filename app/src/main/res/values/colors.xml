@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_black">#FF000000</color>
+    <color name="semi_black">#80000000</color>
+    <color name="semi_white">#80FFFFFF</color>
+    <color name="accent_blue">#FF6B8FCF</color>
+    <color name="accent_blue_soft">#B2BDD9</color>
+    <color name="sos_red">#FFF1323C</color>
+    <color name="background_white">#FFFFFFFF</color>
+    <color name="background_grey">#FFF6F6F6</color>
+
+    <color name="element_grey">#FFDAD5D5</color>
+    <color name="border_grey">#FFE0E0E0</color>
+    <color name="tap_grey">#C7C7C7</color>
+
+    <color name="night_element_background">#383838</color>
+
+</resources>

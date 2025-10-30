@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.android.biosafe.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_navigation_home_to_navigation_messages"
+            app:destination="@id/navigation_messages" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_articles"
+        android:name="com.android.biosafe.ui.article.ArticleFragment"
+        android:label="@string/title_articles"
+        tools:layout="@layout/fragment_article" >
+        <action
+            android:id="@+id/action_navigation_articles_to_navigation_map"
+            app:destination="@id/navigation_map" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_messages"
+        android:name="com.android.biosafe.ui.messages.MessagesFragment"
+        android:label="@string/title_messages"
+        tools:layout="@layout/fragment_messages" >
+        <action
+            android:id="@+id/action_navigation_messages_to_navigation_sos"
+            app:destination="@id/navigation_sos" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_map"
+        android:name="com.android.biosafe.ui.map.MapFragment"
+        android:label="@string/title_map"
+        tools:layout="@layout/fragment_map"/>
+
+    <fragment
+        android:id="@+id/navigation_sos"
+        android:name="com.android.biosafe.ui.sos.SosFragment"
+        android:label="@string/title_sos"
+        tools:layout="@layout/fragment_sos">
+        <action
+            android:id="@+id/action_navigation_sos_to_navigation_articles"
+            app:destination="@id/navigation_articles" />
+    </fragment>
+</navigation>
